@@ -101,22 +101,13 @@ n8n Webhook
 Customer   Internal
  Email      Email
 ```
-
-
-
-#### Production Architecture / Deployment
-
-![Madhulata Deployment](screenshots/madhulata-deployment.png)
-
 ---
 
 ## 🤖 2. LangGraph OpenAI Chatbot
 
 ### Stateful GenAI Chatbot Built with LangGraph
 
-**Repository:** `[Add GitHub repository URL]`
-
-**Live Demo:** `[Add live application URL when deployed]`
+**Repository:** `https://github.com/anupks2510/langgraph-chatbot`
 
 **Tech Stack**
 
@@ -162,11 +153,6 @@ Generated Response
   ▼
 Updated Conversation State
 ```
-
-### 📸 Screenshot
-
-![LangGraph Chatbot](screenshots/langgraph-chatbot.png)
-
 ---
 
 ## 🧠 3. n8n Agentic Personal Assistant
