@@ -102,19 +102,7 @@ Customer   Internal
  Email      Email
 ```
 
-### 📸 Screenshots
 
-#### Website
-
-![Madhulata Website](screenshots/madhulata-home.png)
-
-#### AI Chatbot
-
-![Madhulata AI Chatbot](screenshots/madhulata-chatbot.png)
-
-#### n8n Lead Automation
-
-![Madhulata n8n Workflow](screenshots/madhulata-n8n.png)
 
 #### Production Architecture / Deployment
 
